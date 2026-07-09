@@ -2,8 +2,8 @@
 
 This project evaluates the Big Red Bark veterinary chatbot by analyzing its interactions with users. Four separate analyses examine different aspects of chatbot performance, each producing a detailed markdown report.
 
-[HuggingFace Dataset](https://huggingface.co/datasets/Sr523/big-red-bark-chat-evaluation)
-[BigRedBarkChat] (https://bigredbarkchat.vet.cornell.edu)
+- [HuggingFace Dataset](https://huggingface.co/datasets/Sr523/big-red-bark-chat-evaluation)
+- [BigRedBarkChat](https://bigredbarkchat.vet.cornell.edu)
 
 ## Analyses
 
